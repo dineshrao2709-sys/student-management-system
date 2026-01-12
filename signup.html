@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System - Sign Up</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="signup-container">
+        <div class="signup-card">
+            <h1>Student Management System</h1>
+            <h2>Create Student Account</h2>
+            <form id="signupForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupRollNumber">Roll Number *</label>
+                        <input type="text" id="signupRollNumber" name="rollNumber" required placeholder="Enter roll number">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupName">Student Name *</label>
+                        <input type="text" id="signupName" name="name" required placeholder="Enter full name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupFatherName">Father's Name *</label>
+                        <input type="text" id="signupFatherName" name="fatherName" required placeholder="Enter father's name">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupMotherName">Mother's Name *</label>
+                        <input type="text" id="signupMotherName" name="motherName" required placeholder="Enter mother's name">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupEmail">Email ID *</label>
+                        <input type="email" id="signupEmail" name="email" required placeholder="Enter email address">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPhone">Phone Number *</label>
+                        <input type="tel" id="signupPhone" name="phone" required placeholder="Enter phone number" maxlength="10" pattern="[0-9]{10}">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupDob">Date of Birth (DD/MM/YYYY) *</label>
+                        <input type="text" id="signupDob" name="dob" required placeholder="DD/MM/YYYY" maxlength="10">
+                    </div>
+                    <div class="form-group">
+                        <label for="signupBloodGroup">Blood Group *</label>
+                        <select id="signupBloodGroup" name="bloodGroup" required>
+                            <option value="">Select Blood Group</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupAddress">Address *</label>
+                    <textarea id="signupAddress" name="address" required placeholder="Enter complete address" rows="3"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupDistrict">District (Tamilnadu) *</label>
+                        <select id="signupDistrict" name="district" required>
+                            <option value="">Select District</option>
+                            <!-- Districts will be populated by JavaScript -->
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupCaste">Caste *</label>
+                        <select id="signupCaste" name="caste" required>
+                            <option value="">Select Caste</option>
+                            <option value="OC">OC (Other Caste)</option>
+                            <option value="BC">BC (Backward Caste)</option>
+                            <option value="MBC">MBC (Most Backward Caste)</option>
+                            <option value="SC">SC (Scheduled Caste)</option>
+                            <option value="ST">ST (Scheduled Tribe)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupCourse">Course *</label>
+                        <select id="signupCourse" name="course" required>
+                            <option value="">Select Course</option>
+                            <option value="B.E.">B.E. (Bachelor of Engineering)</option>
+                            <option value="B.Tech">B.Tech (Bachelor of Technology)</option>
+                            <option value="B.Sc">B.Sc (Bachelor of Science)</option>
+                            <option value="B.Com">B.Com (Bachelor of Commerce)</option>
+                            <option value="BBA">BBA (Bachelor of Business Administration)</option>
+                            <option value="BA">BA (Bachelor of Arts)</option>
+                            <option value="M.E.">M.E. (Master of Engineering)</option>
+                            <option value="M.Tech">M.Tech (Master of Technology)</option>
+                            <option value="M.Sc">M.Sc (Master of Science)</option>
+                            <option value="MBA">MBA (Master of Business Administration)</option>
+                            <option value="MCA">MCA (Master of Computer Applications)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupDepartment">Department *</label>
+                        <select id="signupDepartment" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="CSE">CSE (Computer Science Engineering)</option>
+                            <option value="ECE">ECE (Electronics and Communication Engineering)</option>
+                            <option value="EEE">EEE (Electrical and Electronics Engineering)</option>
+                            <option value="ME">ME (Mechanical Engineering)</option>
+                            <option value="CE">CE (Civil Engineering)</option>
+                            <option value="IT">IT (Information Technology)</option>
+                            <option value="AIDS">AIDS (Artificial Intelligence and Data Science)</option>
+                            <option value="CSBS">CSBS (Computer Science and Business Systems)</option>
+                            <option value="Mathematics">Mathematics</option>
+                            <option value="Physics">Physics</option>
+                            <option value="Chemistry">Chemistry</option>
+                            <option value="English">English</option>
+                            <option value="Commerce">Commerce</option>
+                            <option value="Business Administration">Business Administration</option>
+                            <option value="Computer Science">Computer Science</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupYear">Year *</label>
+                        <select id="signupYear" name="year" required>
+                            <option value="">Select Year</option>
+                            <option value="I">I Year</option>
+                            <option value="II">II Year</option>
+                            <option value="III">III Year</option>
+                            <option value="IV">IV Year</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupSemester">Semester *</label>
+                        <select id="signupSemester" name="semester" required>
+                            <option value="">Select Semester</option>
+                            <option value="I">I Semester</option>
+                            <option value="II">II Semester</option>
+                            <option value="III">III Semester</option>
+                            <option value="IV">IV Semester</option>
+                            <option value="V">V Semester</option>
+                            <option value="VI">VI Semester</option>
+                            <option value="VII">VII Semester</option>
+                            <option value="VIII">VIII Semester</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="signupSection">Section *</label>
+                        <select id="signupSection" name="section" required>
+                            <option value="">Select Section</option>
+                            <option value="A">Section A</option>
+                            <option value="B">Section B</option>
+                            <option value="C">Section C</option>
+                            <option value="D">Section D</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupAdmissionYear">Admission Year *</label>
+                        <input type="number" id="signupAdmissionYear" name="admissionYear" required placeholder="e.g., 2024" min="2000" max="2030">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="signupRegNumber">Registration Number</label>
+                    <input type="text" id="signupRegNumber" name="regNumber" placeholder="Enter registration number (optional)">
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Create Account</button>
+                    <button type="button" class="btn btn-secondary" onclick="window.location.href='index.html'">Cancel</button>
+                </div>
+            </form>
+            <div id="errorMessage" class="error-message"></div>
+            <div class="login-link">
+                Already have an account? <a href="index.html">Login here</a>
+            </div>
+        </div>
+    </div>
+    <script src="signup.js"></script>
+</body>
+</html>
